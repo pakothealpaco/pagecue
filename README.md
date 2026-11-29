@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/pakothealpaco/pagecue/actions/workflows/ci.yml"><img src="https://github.com/pakothealpaco/pagecue/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
-  <img src="https://img.shields.io/badge/Chrome%20Web%20Store-coming%20soon-lightgrey" alt="Chrome Web Store: coming soon">
+  <a href="https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan"><img src="https://img.shields.io/badge/Chrome%20Web%20Store-available-blue" alt="Chrome Web Store: available"></a>
 </p>
 
 <p align="center">
@@ -47,12 +47,9 @@ pagecue gives any page a presenter view, built around Claude. Tell Claude what y
 
 ## Install
 
-**The extension.** A Chrome Web Store listing is coming. Until then, it takes a minute:
+**The extension.** [Add pagecue to Chrome](https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan) from the Chrome Web Store. It's free.
 
-1. Download `pagecue-extension.zip` from the [latest release](https://github.com/pakothealpaco/pagecue/releases/latest) and unzip it.
-2. Open `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the unzipped folder.
-
-Chrome shows a Developer mode notice for extensions installed this way; that's expected until the store listing is live. pagecue is built and tested for Chrome; other Chromium browsers such as Edge, Brave and Arc should work too. It asks for no site access until you click it on a page.
+pagecue is built and tested for Chrome; other Chromium browsers such as Edge, Brave and Arc should work too. It asks for no site access until you click it on a page.
 
 **pagecue for Claude.**
 

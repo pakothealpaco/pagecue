@@ -11,6 +11,9 @@ import '@fontsource/ibm-plex-mono/400.css';
 import Mark from '../assets/mark.svg?raw';
 
 const repo = 'https://github.com/pakothealpaco/pagecue';
+const storePage = 'https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan';
+// The UTM tags tell the store's own statistics which button an install came from.
+const store = (button: string) => `${storePage}?utm_source=usepagecue.com&utm_medium=website&utm_campaign=${button}`;
 const title = 'pagecue: speaker notes for any web page, written with Claude';
 const description =
   'Speaker notes for any report, dashboard or site, written with Claude, in a private window that follows the page as you scroll. Free for Chrome.';
@@ -42,7 +45,8 @@ const ld = [
     operatingSystem: 'Chrome',
     license: 'https://opensource.org/licenses/MIT',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
-    sameAs: [repo],
+    installUrl: storePage,
+    sameAs: [repo, storePage],
   },
 ];
 
@@ -137,7 +141,7 @@ const months = [820, 860, 910, 990, 1080, 1180, 1300, 1460, 1620];
           the page as you scroll.
         </p>
         <div class="actions">
-          <a class="button primary" href="#install" data-goatcounter-click="click-install-hero">Install for Chrome</a>
+          <a class="button primary" href={store('hero')} data-goatcounter-click="click-store-hero">Add to Chrome</a>
           <a class="button" href="/guide/quick-start/" data-goatcounter-click="click-try-hero">Try it in five minutes</a>
           <a class="button watch" href="https://youtu.be/gCTruNZXxYg" data-goatcounter-click="click-watch-video">
             <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3.2v9.6L12.6 8z" /></svg>Watch the video
@@ -330,16 +334,15 @@ const months = [820, 860, 910, 990, 1080, 1180, 1300, 1460, 1620];
           <div>
             <h3>1. The Chrome extension</h3>
             <p>
-              Coming soon to the Chrome Web Store. Until then, download it from GitHub and load it in Chrome: it takes a
-              minute.
+              Free in the Chrome Web Store. It asks for no access to your sites when you install it.
             </p>
-            <a class="button primary" href={`${repo}/releases/latest`} data-goatcounter-click="click-download-extension">Download pagecue</a>
+            <a class="button primary" href={store('install')} data-goatcounter-click="click-store-install">Add to Chrome</a>
             <p class="small"><a href="/guide/install/" data-goatcounter-click="click-install-guide">Step-by-step install</a></p>
           </div>
           <div>
             <h3>2. The Claude plugin</h3>
             <p>
-              In claude.ai or the Claude app: <b>Plugins → Add → Add marketplace</b>, then
+              In claude.ai or the Claude app: <b>Plugins → Add → Add marketplace</b>, then{' '}
               <code>pakothealpaco/pagecue</code>. In Claude Code:
             </p>
             <pre><code>/plugin marketplace add pakothealpaco/pagecue

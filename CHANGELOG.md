@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **In the Chrome Web Store.** pagecue installs with one click from the [Chrome Web Store](https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan).
 - **Skill:** Claude marks only parts that stack vertically, never one inside or beside another, so no cue is squeezed out by its neighbour.
 
 ## 0.4.0 (2026-11-26)

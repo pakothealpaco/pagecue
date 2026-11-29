@@ -7,21 +7,13 @@ import { Steps, Tabs, TabItem, Aside } from '@astrojs/starlight/components';
 
 ## The Chrome extension
 
-<Aside type="note" title="Chrome Web Store: coming soon">
-Until pagecue is in the Chrome Web Store, you install it from its release on GitHub. It takes a minute, and Chrome keeps it after a restart.
-</Aside>
-
 <Steps>
 
-1. Download **`pagecue-extension.zip`** from the [latest release](https://github.com/pakothealpaco/pagecue/releases/latest) and unzip it.
+1. Open [pagecue in the Chrome Web Store](https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan?utm_source=usepagecue.com&utm_medium=website&utm_campaign=guide).
 
-2. Open `chrome://extensions` in Chrome and turn on **Developer mode** (top right).
+2. Click **Add to Chrome**, then **Add extension**.
 
-3. Click **Load unpacked** and choose the unzipped folder.
-
-   Chrome shows a notice about developer-mode extensions. That's expected for extensions installed this way.
-
-4. Pin pagecue so it's always in the toolbar: click the puzzle-piece icon next to the address bar, then the pin next to **pagecue**.
+3. Pin pagecue so it's always in the toolbar: click the puzzle-piece icon next to the address bar, then the pin next to **pagecue**.
 
 </Steps>
 
@@ -30,6 +22,10 @@ On first install pagecue opens a short welcome page: it shows whether the button
 pagecue is made and tested for Chrome. Other Chromium browsers (Edge, Brave, Arc) should work the same way.
 
 pagecue asks for no access to your sites when you install it. It reaches a page only when you click its button there; see [Permissions](/guide/reference/permissions/).
+
+<Aside type="note" title="Installed from the zip before?">
+Chrome treats the store version as a separate extension, so your cues don't move by themselves. For each page with your own cues, choose **Export cues…** in the ··· menu, then load the file with **Add cues from Claude…** in the store version ([how](/guide/editing/#move-cues-to-another-computer)). After that, remove the old one in `chrome://extensions`.
+</Aside>
 
 ### Local files
 
