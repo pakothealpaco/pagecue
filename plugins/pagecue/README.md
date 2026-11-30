@@ -1,6 +1,6 @@
 # pagecue plugin for Claude
 
-Write presenter cues with Claude for a report, dashboard or website, one Claude builds or any page you present, and read them in the [pagecue](../../README.md) Chrome extension's private prompter.
+Write presenter cues with Claude for a report, dashboard or website, one Claude builds or any page you present, and read them in the [pagecue](../../README.md) Chrome extension's private prompter. Add it free from the [Chrome Web Store](https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan).
 
 ```
 /plugin marketplace add pakothealpaco/pagecue

@@ -19,6 +19,8 @@ npm ci
 npm run dev     # Chrome with the extension and hot reload
 ```
 
+Without hot reload: `npm run build`, then load `extension/.output/chrome-mv3` with **Load unpacked** in `chrome://extensions`. This is a separate extension from the [Chrome Web Store](https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan) one. To build the Claude desktop extension: `node plugins/pagecue/scripts/pack-desktop-extension.mjs` from the repository root.
+
 To try a change on real sites, `npm run qa -- <url> …` runs the presenter flow on each page (connect, add three cues, scroll, reload) with a test build that may access every site.
 
 To refresh the README's pictures after changing the prompter: `PAGECUE_E2E=1 npx wxt build && node scripts/readme-media.mjs`.
@@ -37,7 +39,7 @@ npm run e2e     # end-to-end test in real Chromium
 
 ## Releasing
 
-Pushing a tag `vX.Y.Z` builds the extension and attaches its zip to a GitHub release. The Chrome Web Store upload is done by hand by the maintainer.
+Pushing a tag `vX.Y.Z` builds the files and attaches them to a GitHub release. Users get the extension from the Chrome Web Store; the maintainer uploads the release's `pagecue-extension.zip` there by hand.
 
 ## Reporting a bug
 

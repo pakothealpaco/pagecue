@@ -42,6 +42,16 @@ export default defineConfig({
             src: 'https://gc.zgo.at/count.js',
           },
         },
+        // Clicks on Chrome Web Store links in the guide, counted like the home page's buttons.
+        {
+          tag: 'script',
+          content: `document.addEventListener('click', (e) => {
+  const a = e.target instanceof Element && e.target.closest('a[href*="chromewebstore.google.com/detail/pagecue/"]');
+  if (!a) return;
+  const from = new URL(a.href).searchParams.get('utm_campaign') || 'guide';
+  window.goatcounter?.count?.({ path: 'click-store-' + from, event: true });
+});`,
+        },
       ],
       components: {
         Footer: './src/components/DocsFooter.astro',

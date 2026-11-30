@@ -38,4 +38,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           notes=$(awk -v v="${GITHUB_REF_NAME#v}" '$0 ~ "^## "v {on=1; next} /^## / && on {exit} on' CHANGELOG.md)
-          gh release create "$GITHUB_REF_NAME" release/*.zip release/*.mcpb --title "pagecue $GITHUB_REF_NAME" --notes "${notes:-See CHANGELOG.md}"
+          install="**[Add pagecue to Chrome](https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan)** from the Chrome Web Store. The files below are for Claude (\`pagecue-skill.zip\`, \`pagecue.mcpb\`) and for the store upload."
+          gh release create "$GITHUB_REF_NAME" release/*.zip release/*.mcpb --title "pagecue $GITHUB_REF_NAME" --notes "$install
+
+          ${notes:-See CHANGELOG.md}"

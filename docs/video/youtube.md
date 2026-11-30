@@ -18,7 +18,8 @@ Ask Claude for speaker notes and it writes short cues for each part of the page.
 • Double-click any cue to change its words
 • Free and open source. No account; your cues stay on your computer
 
-Get it: https://usepagecue.com
+Add to Chrome (free): https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan
+Website: https://usepagecue.com
 Guide: https://usepagecue.com/guide/
 Source: https://github.com/pakothealpaco/pagecue
 

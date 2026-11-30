@@ -140,7 +140,7 @@ Without the checker, check by reading what you wrote: valid JSON with `"pagecue"
 
 Finish with a short summary in the user's language: how many cues, the list of titles, where the cues are, and these steps:
 
-1. Install the pagecue extension for Chrome if it is not installed yet (usepagecue.com).
+1. Add pagecue to Chrome if it is not installed yet, free in the Chrome Web Store: https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan
 2. Open the page in Chrome and click the pagecue button in the toolbar (or press Alt+Shift+P). The prompter opens in its own window with the cues. If it was already open, the cues have appeared in it.
    - For an artifact: open it in Chrome (in claude.ai, or on its own page). The first time, the prompter asks to allow claudeusercontent.com, where artifacts run; allow it once.
    - For case C: in the prompter, choose **⋯ → Add cues from Claude** and paste the code block, or drag the `.cues.json` file onto the prompter.

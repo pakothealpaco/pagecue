@@ -4,7 +4,7 @@
   "display_name": "pagecue",
   "version": "0.4.0",
   "description": "Lets Claude write and change your pagecue speaker cues live in the prompter.",
-  "long_description": "pagecue is a Chrome extension: a private prompter window shows your speaker cues for the web page you present in Zoom, Meet or Teams. With this extension, Claude can see the page the prompter follows and add, change, show or remove cues there while you rehearse (\"make cue 3 shorter\"), and send a whole set of cues for a page. Everything stays on your computer: the extension talks to the pagecue Chrome extension through a small server on 127.0.0.1 only.",
+  "long_description": "pagecue is a Chrome extension: a private prompter window shows your speaker cues for the web page you present in Zoom, Meet or Teams. Add it free from the Chrome Web Store. With this extension, Claude can see the page the prompter follows and add, change, show or remove cues there while you rehearse (\"make cue 3 shorter\"), and send a whole set of cues for a page. Everything stays on your computer: the extension talks to the pagecue Chrome extension through a small server on 127.0.0.1 only.",
   "author": {
     "name": "Daniel Kheyfets",
     "email": "pakothealpaco@gmail.com",

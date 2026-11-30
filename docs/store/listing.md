@@ -1,6 +1,8 @@
 # Chrome Web Store listing
 
-Everything the Chrome Web Store developer dashboard asks for, ready to paste. The images in this folder are made by `extension/scripts/store-media.mjs`; the package is `pagecue-extension.zip` from the [latest release](https://github.com/pakothealpaco/pagecue/releases/latest).
+**Live:** https://chromewebstore.google.com/detail/pagecue/jibijhbomdnhdoddcfncbcfgbgnokcan
+
+The text in the Chrome Web Store developer dashboard, kept here for the next update. The images in this folder are made by `extension/scripts/store-media.mjs`; the package is `pagecue-extension.zip` from the [latest release](https://github.com/pakothealpaco/pagecue/releases/latest).
 
 ## Store listing
 

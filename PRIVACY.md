@@ -1,6 +1,6 @@
 # Privacy policy
 
-pagecue is a Chrome extension and a Claude Code plugin. This policy covers both. Last updated: November 25, 2026.
+pagecue is a Chrome extension and a Claude Code plugin. This policy covers both. Last updated: November 30, 2026.
 
 ## The short version
 
@@ -38,7 +38,7 @@ The prompter is a separate window. When you present, share only the page's tab o
 
 ## The website
 
-usepagecue.com counts visits with [GoatCounter](https://www.goatcounter.com): no cookies, and nothing that identifies you (the page, the referring site, the browser and screen size, and the country worked out from the IP address, which isn't stored). The extension and the plugin never send anything to it.
+usepagecue.com counts visits with [GoatCounter](https://www.goatcounter.com): no cookies, and nothing that identifies you (the page, the referring site, the browser and screen size, and the country worked out from the IP address, which isn't stored). It counts clicks on a few buttons and links, such as **Add to Chrome**, the same way. The extension and the plugin never send anything to it.
 
 ## Contact
 
