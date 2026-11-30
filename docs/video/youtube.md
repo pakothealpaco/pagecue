@@ -37,4 +37,4 @@ Source: https://github.com/pakothealpaco/pagecue
 
 **Voice-over licence:** made on the ElevenLabs free plan, which allows non-commercial use with credit, so the description ends with "Voice: ElevenLabs (elevenlabs.io)". pagecue is free and the channel is not monetized; if that changes, move to a paid ElevenLabs plan first.
 
-**Live:** https://youtu.be/gCTruNZXxYg on the pakothealpaco channel (@pakothealpaco). Links in the description are plain text until the channel's advanced verification is approved.
+**Live:** https://youtu.be/gCTruNZXxYg on the pakothealpaco channel (@pakothealpaco). The links in the description are clickable (checked 2026-11-30).
